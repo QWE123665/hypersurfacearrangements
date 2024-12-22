@@ -11,3 +11,5 @@ brute_force_ipm.ipynb contains code for sampling one interior point per region b
 CD_Morse_BFHV_random.ipynb contains code for using Morse, CD, BFHV for sampling one interior point per region for random hyperplane arrangements in R^3 and R^4.
 
 concentric_circles.ipynb contains computations for Example 3.13 in the paper.
+
+hyperplanes_normal_to_vectors01.ipynb contains code for the experiments on the resonance arrangements using the method Morse.
